@@ -1,0 +1,270 @@
+my portfolio
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jangam Mahesh | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1220;
+    color: white;
+    line-height: 1.7;
+}
+
+header {
+    background: #111c2e;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: #58a6ff;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #58a6ff;
+}
+
+.hero {
+    min-height: 85vh;
+    padding: 120px 8%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #0b1220, #173b63);
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.hero span {
+    color: #58a6ff;
+}
+
+.hero p {
+    color: #b8c5d6;
+    max-width: 650px;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #58a6ff;
+    color: #07111f;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+h2 {
+    color: #58a6ff;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 800px;
+    color: #b8c5d6;
+}
+
+.card {
+    background: #111c2e;
+    border: 1px solid #24344b;
+    padding: 25px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+}
+
+.card h3 {
+    color: #58a6ff;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #173b63;
+    padding: 10px 18px;
+    border-radius: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111c2e;
+    color: #b8c5d6;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">JM.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifactions">certifactions</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h1>Hello, I'm <span>Jangam Mahesh</span></h1>
+        <h2>MCA Student | Aspiring Software Developer</h2>
+        <p>
+            Passionate about technology, software development,
+            DevOps and Artificial Intelligence.
+            Always learning and building new things.
+        </p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I am Jangam Mahesh, a BCA graduate currently pursuing
+        MCA at Sri Chaitanya Technical Campus.
+        I am interested in software development, programming,
+        DevOps and Artificial Intelligence.
+        I enjoy learning new technologies and developing
+        practical solutions.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+
+    <div class="card">
+        <h3>Master of Computer Applications (MCA)</h3>
+        <p>Sri Chaitanya Technical Campus</p>
+        <p>2026 - Present</p>
+    </div>
+
+    <div class="card">
+        <h3>Bachelor of Computer Applications (BCA)</h3>
+        <p>Masterji Degree and PG College(HNK)</p>
+        <p>2023 - 2026</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>C Programming</span>
+        <span>C++</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>MySQL</span>
+        <span>Linux</span>
+        <span>DevOps</span>
+        <span>AI</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="card">
+        <h3>Project Details Coming Soon</h3>
+        <p>
+            I am working on improving my technical skills
+            and building practical projects.
+        
+        </p>
+    </div>
+</section>
+<section id="Certifications">
+    <h2>Certifications</h2>
+    <div class="card">
+        <h3>Build AI AUtomations with make/zaiper(zero code)</h3>
+        <p>free academy.ai</p>
+        <img src="C:\Users\USER\Downloads\WhatsApp Image 2026-12-23 at 11.31.03 PM.jpeg" alt="Certification Image" width="400" height="300">
+    </div>
+    <div class="card">
+        <h3>Writting effective learning objectives with ai </h3>
+        <p>IBM skills build</p>
+        <img src="C:\Users\USER\Downloads\WhatsApp Image 2026-12-23 at 11.31.31 PM.jpeg" alt="Certification Image" width="400" height="300">
+    </div>
+    <div class="card">
+        <h3>Python 101 for Data Science</h3>
+        <p>IBM </p>
+        <a href="C:\Users\USER\Downloads\IBM PY0101EN Certificate _ Cognitive Class.pdf" target="_blank">View Certification</a>
+    </div>
+    <div class="card">
+        <h3>GenAI Tools Workshop</h3>
+        <p>InfraOne SCHOOL OF AI </p>
+        <a href="C:\Users\USER\Downloads\InfraOneCertificate.pdf"target="_blank">View Certification</a>
+    </div>
+
+    </div>
+</section>
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+        <p>Location: BN Reddy Nagar, Hyderabad</p>
+        <p>Email: jangammahesh5177@gmail.com</p>
+        <p>LinkedIn: https://www.linkedin.com/in/jangam-mahesh-a21485338</p>
+        <p>phone number:9390686478</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Jangam Mahesh | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
